@@ -39,14 +39,8 @@ client/      # React app (Vite + Tailwind)
 server/      # Express API server
 ```
 
-## Notes
-- On first run, the server ensures `server/data/expenses.json` exists.
-- If the client cannot fetch, ensure the server is running.
+
 
 ## Scripts
 - Client: `npm run dev`, `npm run build`, `npm run preview`, `npm run lint`
 - Server: `npm start`, `npm run dev`
-
-## Troubleshooting
-- Vite JSX errors: ensure components use `.jsx` extension. This repo already uses `.jsx` with `.js` shims.
-- Port conflicts: stop existing processes on 5173/5000 or change ports.
